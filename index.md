@@ -4,9 +4,9 @@ layout: default
 ---
 
 <p class="teaser">
-<video width="85%" autoplay loop muted playsinline controls poster="assets/dailywildfirecan_explainer.gif?v=2">
-  <source src="assets/dailywildfirecan_explainer.mp4?v=2" type="video/mp4">
-  <img src="assets/dailywildfirecan_explainer.gif?v=2" width="100%" alt="DailyWildfireCAN explainer animation"/>
+<video width="85%" autoplay loop muted playsinline controls poster="assets/dailywildfirecan_explainer.gif?v=3">
+  <source src="assets/dailywildfirecan_explainer.mp4?v=3" type="video/mp4">
+  <img src="assets/dailywildfirecan_explainer.gif?v=3" width="100%" alt="DailyWildfireCAN explainer animation"/>
 </video>
 </p>
 
