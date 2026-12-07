@@ -1,5 +1,5 @@
 
 ##
 
-Github Page for the paper "CanadaWildFireDaily: A Large-scale Dataset for Daily Wildfire Spread in Canada".  
+Github Page for the paper "DailyWildfireCAN: A Dataset and Benchmark for Daily Wildfire Spread in Canada".  
 
